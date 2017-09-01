@@ -19,5 +19,9 @@ Viewing and responding to feedback
 - [to view comments](https://feedback.userreport.com/a880f226-1f87-46eb-8f2b-bd909f6bbd68/).
 - [log in to manage comments](http://admin.userreport.com).
 
+# Other pages
+
+- Things I have learned
+
 
 
