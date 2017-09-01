@@ -15,7 +15,7 @@ To update a new instance of the repository
 
 # Other important things...
 
-- admin.userreport.com is where to log in to view comments.
+- [Userreport.com](http://admin.userreport.com) is where to log in to view comments.
 
 
 
