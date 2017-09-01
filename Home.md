@@ -11,7 +11,11 @@ To get things running in heroku in the cloud...
 - heroku ps:scale web=1
 
 To update a new instance of the repository
-- npm install
+- npm install (I think - still testing this out)
+
+# Other important things...
+
+- admin.userreport.com is where to log in to view comments.
 
 
 
