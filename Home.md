@@ -13,6 +13,9 @@ To get things running in heroku in the cloud...
 To update a new instance of the repository
 - npm install (I think - still testing this out)
 
+To create a remote repo for Heroku
+- heroku git:remote -a blucore
+
 # Other important things...
 
 Viewing and responding to feedback
